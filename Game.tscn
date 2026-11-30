@@ -1,56 +1,61 @@
-[gd_scene format=3 uid="uid://oxgm1bgawhjm"]
+[gd_scene format=4 uid="uid://oxgm1bgawhjm"]
 
 [ext_resource type="PackedScene" uid="uid://dla7bp5w07p14" path="res://entities/player.tscn" id="1_wbfu4"]
+[ext_resource type="Texture2D" uid="uid://b753v4riiyb2m" path="res://Seasonal Tilesets/1 - Grassland/Terrain (16 x 16).png" id="2_xkndl"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_xkndl"]
-size = Vector2(136.125, 19.203125)
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u44n3"]
+texture = ExtResource("2_xkndl")
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+11:2/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+15:3/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+11:4/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+11:5/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+4:8/0 = 0
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wbfu4"]
-size = Vector2(53, 19.601563)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_u44n3"]
-size = Vector2(54.5, 9.300781)
+[sub_resource type="TileSet" id="TileSet_sb48q"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_u44n3")
 
 [node name="Game" type="Node2D" unique_id=2145327435]
 position = Vector2(6, 10)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1648438608]
-position = Vector2(228, 86)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=788776928]
-position = Vector2(-173, 97.39844)
-shape = SubResource("RectangleShape2D_xkndl")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1090101996]
-position = Vector2(-62, 97)
-shape = SubResource("RectangleShape2D_wbfu4")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=244542390]
-position = Vector2(0.5, 88.80078)
-shape = SubResource("RectangleShape2D_wbfu4")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1884467498]
-position = Vector2(62, 71)
-shape = SubResource("RectangleShape2D_u44n3")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D" unique_id=857979679]
-position = Vector2(160, 31)
-shape = SubResource("RectangleShape2D_u44n3")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D" unique_id=63047748]
-position = Vector2(203, 11)
-shape = SubResource("RectangleShape2D_u44n3")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
-[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D" unique_id=1893274021]
-position = Vector2(110, 50)
-shape = SubResource("RectangleShape2D_u44n3")
-debug_color = Color(4.428029e-06, 0.6453497, 0.2685938, 0.41960785)
-
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_wbfu4")]
-position = Vector2(66, 157)
+position = Vector2(72, 45)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1197784491]
+tile_map_data = PackedByteArray("AAABAAkAAAAEAAEAAAACAAkAAAAEAAEAAAADAAkAAAAEAAEAAAAEAAkAAAAEAAEAAAAFAAkAAAAEAAEAAAAGAAkAAAAEAAEAAAAHAAkAAAAEAAEAAAAIAAkAAAAEAAEAAAAAAAkAAAAEAAEAAAAJAAgAAAADAAEAAAAKAAgAAAAEAAEAAAALAAgAAAAEAAEAAAAMAAgAAAAEAAEAAAAOAAcAAAAEAAEAAAAPAAcAAAAEAAEAAAAQAAcAAAAEAAEAAAANAAcAAAADAAEAAAARAAYAAAADAAEAAAASAAYAAAAEAAEAAAATAAYAAAAEAAEAAAAUAAYAAAAEAAEAAAAVAAYAAAAEAAEAAAAWAAYAAAAFAAEAAAAWAAcAAAAFAAIAAAAWAAgAAAAFAAIAAAAWAAkAAAAFAAIAAAAWAAoAAAAFAAIAAAAWAAsAAAAFAAIAAAD//wkAAAADAAEAAAD//woAAAADAAIAAAD//wsAAAADAAIAAAAAAAsAAAAEAAIAAAABAAsAAAAEAAIAAAACAAsAAAAEAAIAAAADAAsAAAAEAAIAAAAEAAsAAAAEAAIAAAAFAAsAAAAEAAIAAAAGAAsAAAAEAAIAAAAHAAsAAAAEAAIAAAAIAAsAAAAEAAIAAAAJAAsAAAAEAAIAAAAKAAsAAAAEAAIAAAALAAsAAAAEAAIAAAAMAAsAAAAEAAIAAAANAAsAAAAEAAIAAAAOAAsAAAAEAAIAAAAPAAsAAAAEAAIAAAAQAAsAAAAEAAIAAAARAAsAAAAEAAIAAAASAAsAAAAEAAIAAAATAAsAAAAEAAIAAAAUAAsAAAAEAAIAAAAVAAsAAAAEAAIAAAAVAAcAAAAEAAIAAAAUAAcAAAAEAAIAAAATAAcAAAAEAAIAAAASAAcAAAAEAAIAAAARAAcAAAADAAMAAAANAAgAAAADAAMAAAAOAAgAAAAEAAIAAAAPAAgAAAAEAAIAAAAQAAgAAAAEAAIAAAARAAgAAAAEAAIAAAASAAgAAAAEAAIAAAATAAgAAAAEAAIAAAAUAAgAAAAEAAIAAAAVAAgAAAAEAAIAAAAVAAkAAAAEAAIAAAAUAAkAAAAEAAIAAAATAAkAAAAEAAIAAAASAAkAAAAEAAIAAAARAAkAAAAEAAIAAAAQAAkAAAAEAAIAAAAPAAkAAAAEAAIAAAANAAkAAAAEAAIAAAAMAAkAAAAEAAIAAAALAAkAAAAEAAIAAAAKAAkAAAAEAAIAAAAJAAkAAAADAAMAAAAOAAkAAAAEAAIAAAAAAAoAAAAEAAIAAAABAAoAAAAEAAIAAAACAAoAAAAEAAIAAAADAAoAAAAEAAIAAAAEAAoAAAAEAAIAAAAFAAoAAAAEAAIAAAAGAAoAAAAEAAIAAAAHAAoAAAAEAAIAAAAIAAoAAAAEAAIAAAAJAAoAAAAEAAIAAAAKAAoAAAAEAAIAAAALAAoAAAAEAAIAAAAMAAoAAAAEAAIAAAANAAoAAAAEAAIAAAAOAAoAAAAEAAIAAAAPAAoAAAAEAAIAAAAQAAoAAAAEAAIAAAARAAoAAAAEAAIAAAASAAoAAAAEAAIAAAATAAoAAAAEAAIAAAAUAAoAAAAEAAIAAAAVAAoAAAAEAAIAAAA=")
+tile_set = SubResource("TileSet_sb48q")
