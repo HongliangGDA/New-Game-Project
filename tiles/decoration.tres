@@ -1,0 +1,58 @@
+[gd_resource type="TileSet" format=3 uid="uid://coupj2gqcqxp3"]
+
+[ext_resource type="Texture2D" uid="uid://v5ik3nq7prf0" path="res://Seasonal Tilesets/1 - Grassland/Grassland_entities (16 x 16).png" id="1_4pksi"]
+[ext_resource type="Texture2D" uid="uid://8g25goax80e2" path="res://Seasonal Tilesets/5 - Misc. universal tiles/Flowers (16 x 16).png" id="2_k56fq"]
+[ext_resource type="Texture2D" uid="uid://cixj8sxqnjxmq" path="res://Seasonal Tilesets/5 - Misc. universal tiles/House (112 x 96).png" id="3_b4fdq"]
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_joorw"]
+tile_data = PackedInt32Array(65536, 327680, 1, 131073, 65536, 5, 65538, 65536, 1, 6, 2, 0, 131082, 65536, 5, 65547, 65536, 1)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_joorw"]
+texture = ExtResource("1_4pksi")
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+1:5/0 = 0
+1:5/0/z_index = 3
+3:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+14:5/0 = 0
+16:5/0 = 0
+18:5/0 = 0
+5:1/size_in_atlas = Vector2i(3, 3)
+5:1/0 = 0
+9:1/size_in_atlas = Vector2i(3, 3)
+9:1/0 = 0
+1:1/size_in_atlas = Vector2i(3, 3)
+1:1/0 = 0
+1:1/0/z_index = 2
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2vekm"]
+texture = ExtResource("2_k56fq")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yx171"]
+texture = ExtResource("3_b4fdq")
+0:0/size_in_atlas = Vector2i(7, 6)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 8)
+
+[resource]
+sources/0 = SubResource("TileSetAtlasSource_joorw")
+sources/1 = SubResource("TileSetAtlasSource_2vekm")
+sources/2 = SubResource("TileSetAtlasSource_yx171")
+pattern_0 = SubResource("TileMapPattern_joorw")
