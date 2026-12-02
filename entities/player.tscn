@@ -122,5 +122,4 @@ frame_progress = 0.6065162
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=700359737]
 limit_left = 0
-limit_top = 0
-limit_bottom = 216
+limit_bottom = 208
