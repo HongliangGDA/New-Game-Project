@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dtn7l7m12hnqf" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/1 - Leaf_top.png" id="8_jo4av"]
 [ext_resource type="PackedScene" uid="uid://cvocpi28fx8wo" path="res://entities/camera.tscn" id="9_jo4av"]
 [ext_resource type="Texture2D" uid="uid://dwf74q3m6nhxq" path="res://Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="10_jxvlp"]
+[ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="12_64es3"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
 texture = ExtResource("10_jxvlp")
@@ -149,3 +150,11 @@ region_rect = Rect2(0, 0, 576, 208)
 position = Vector2(78, 144)
 limit_top = -3
 limit_right = 820
+
+[node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("12_64es3")]
+position = Vector2(813, 182)
+
+[node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
+position = Vector2(0, -86)
+
+[editable path="LevelEnd"]
