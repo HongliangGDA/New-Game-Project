@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://comof1xf8me0c" path="res://Seasonal Tilesets/3 - Tropics/Background parts/3 - Background_clouds.png" id="6_pss51"]
 [ext_resource type="Texture2D" uid="uid://c3d5sn5uxxyc" path="res://Seasonal Tilesets/3 - Tropics/Background parts/1 - Waters_version_1.png" id="7_17pmc"]
 [ext_resource type="Texture2D" uid="uid://b2kr3je3m8jno" path="res://Seasonal Tilesets/3 - Tropics/Background parts/2 - Waters_version_2.png" id="8_7xb8y"]
+[ext_resource type="PackedScene" uid="uid://cvocpi28fx8wo" path="res://entities/camera.tscn" id="9_34ia6"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7xb8y"]
 animations = [{
@@ -90,3 +91,6 @@ sprite_frames = SubResource("SpriteFrames_7xb8y")
 autoplay = "default"
 frame_progress = 0.5376187
 centered = false
+
+[node name="Camera" parent="." unique_id=967735340 instance=ExtResource("9_34ia6")]
+position = Vector2(109, 163)

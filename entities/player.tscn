@@ -104,7 +104,7 @@ animations = [{
 "speed": 6.0
 }]
 
-[node name="Player" type="CharacterBody2D" unique_id=1062904473]
+[node name="Player" type="CharacterBody2D" unique_id=1062904473 groups=["Player"]]
 script = ExtResource("1_merdl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=603156747]
@@ -119,7 +119,3 @@ animation = &"jump"
 autoplay = "idle"
 frame = 1
 frame_progress = 0.6065162
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=700359737]
-limit_left = 0
-limit_bottom = 208
