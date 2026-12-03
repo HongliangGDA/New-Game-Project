@@ -56,6 +56,9 @@ texture = ExtResource("10_jxvlp")
 [sub_resource type="TileSet" id="TileSet_64es3"]
 sources/0 = SubResource("TileSetAtlasSource_gwku7")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_64es3"]
+size = Vector2(20, 195)
+
 [node name="Forest" type="Node2D" unique_id=1243377389]
 metadata/_edit_vertical_guides_ = [820.0]
 
@@ -152,9 +155,11 @@ limit_top = -3
 limit_right = 820
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("12_64es3")]
-position = Vector2(813, 182)
+position = Vector2(833, 182)
+next_level = "tropic"
 
 [node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
-position = Vector2(0, -86)
+position = Vector2(0, -87.5)
+shape = SubResource("RectangleShape2D_64es3")
 
 [editable path="LevelEnd"]

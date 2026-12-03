@@ -25,8 +25,8 @@ animations = [{
 "speed": 6.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_t8vtq"]
-size = Vector2(20, 193)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d18o5"]
+size = Vector2(20, 192)
 
 [node name="Tropic" type="Node2D" unique_id=2012391105]
 
@@ -101,13 +101,14 @@ limit_top = -10000007
 limit_right = 624
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_bmxgx")]
-position = Vector2(13, 175)
+position = Vector2(548, 177)
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("10_d18o5")]
-position = Vector2(612, 183)
+position = Vector2(638, 181)
+next_level = "forest"
 
 [node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
-position = Vector2(0, -86.5)
-shape = SubResource("RectangleShape2D_t8vtq")
+position = Vector2(0, -86)
+shape = SubResource("RectangleShape2D_d18o5")
 
 [editable path="LevelEnd"]
