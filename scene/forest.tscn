@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" uid="uid://cvtri1mvh5dga" path="res://tiles/terrain.tres" id="2_2xpkg"]
 [ext_resource type="Texture2D" uid="uid://chwe1ube1t7bd" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/6 - Distant_trees.png" id="3_gbfvw"]
 [ext_resource type="Texture2D" uid="uid://dqilnfyh3w3nh" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/5 - Tree_row_BG_2.png" id="4_e3l50"]
+[ext_resource type="TileSet" uid="uid://coupj2gqcqxp3" path="res://tiles/decoration.tres" id="4_gwku7"]
 [ext_resource type="Texture2D" uid="uid://dkbbsu3ecfqmp" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/4 - Tree_row_BG_1.png" id="5_fk3cu"]
 [ext_resource type="Texture2D" uid="uid://bwq3d3lnrp7co" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/3 - Bottom_leaf_piles.png" id="6_qxlj4"]
 [ext_resource type="Texture2D" uid="uid://bfom1skb77xo4" path="res://Seasonal Tilesets/2 - Autumn Forest/Background parts/2 - Trees.png" id="7_qxlj4"]
@@ -55,13 +56,25 @@ texture = ExtResource("10_jxvlp")
 sources/0 = SubResource("TileSetAtlasSource_gwku7")
 
 [node name="Forest" type="Node2D" unique_id=1243377389]
+metadata/_edit_vertical_guides_ = [820.0]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_e2knd")]
 position = Vector2(85, 144)
 
-[node name="Terrain" type="TileMapLayer" parent="." unique_id=1070854211]
+[node name="TileMaps" type="Node" parent="." unique_id=1430460947]
+
+[node name="Terrain" type="TileMapLayer" parent="TileMaps" unique_id=1070854211]
 tile_map_data = PackedByteArray("AAAAAAwAAQACAAMAAAABAAwAAQACAAMAAAACAAwAAQACAAMAAAADAAwAAQACAAMAAAAEAAwAAQACAAMAAAAFAAwAAQACAAMAAAAGAAwAAQACAAMAAAAHAAwAAQACAAMAAAAIAAwAAQACAAMAAAAJAAwAAQACAAMAAAAKAAwAAQACAAMAAAALAAwAAQACAAMAAAAMAAwAAQACAAMAAAANAAwAAQACAAMAAAAOAAwAAQACAAMAAAAPAAwAAQACAAMAAAAQAAwAAQACAAMAAAARAAwAAQACAAMAAAASAAwAAQACAAMAAAATAAwAAQACAAMAAAAUAAwAAQACAAMAAAAVAAwAAQACAAMAAAAWAAwAAQACAAMAAAAXAAwAAQACAAMAAAAYAAwAAQACAAMAAAAZAAwAAQACAAMAAAAaAAwAAQACAAMAAAAbAAwAAQACAAMAAAAcAAwAAQACAAMAAAAdAAwAAQACAAMAAAAeAAwAAQACAAMAAAAfAAwAAQACAAMAAAAgAAwAAQACAAMAAAAhAAwAAQADAAMAAAAiAAwAAQAEAAQAAAAjAAwAAQAEAAQAAAAkAAwAAQAEAAQAAAAlAAwAAQAEAAQAAAAmAAwAAQAEAAQAAAAnAAwAAQAEAAQAAAAoAAwAAQAEAAQAAAApAAwAAQAEAAQAAAAqAAwAAQAEAAQAAAArAAwAAQAEAAQAAAAsAAwAAQAEAAQAAAAtAAwAAQAFAAMAAAAuAAwAAQACAAMAAAAvAAwAAQACAAMAAAAwAAwAAQACAAMAAAAxAAwAAQACAAMAAAAyAAwAAQACAAMAAAAzAAwAAQACAAMAAAA0AAwAAQACAAMAAAA1AAwAAQACAAMAAAAKAAkAAQAJAAMAAAALAAkAAQAKAAMAAAAMAAkAAQANAAMAAAAOAAcAAQAJAAMAAAAPAAcAAQAKAAMAAAAQAAcAAQANAAMAAAASAAUAAQAJAAMAAAATAAUAAQAKAAMAAAAUAAUAAQANAAMAAAAWAAMAAQAJAAMAAAAXAAMAAQAKAAMAAAAYAAMAAQANAAMAAAAhAAoAAQABAAMAAAAiAAoAAQACAAMAAAAjAAoAAQACAAMAAAAkAAkAAQADAAUAAAAkAAgAAQABAAMAAAAlAAgAAQACAAMAAAAmAAgAAQACAAMAAAAnAAYAAQABAAMAAAAoAAYAAQACAAMAAAApAAYAAQACAAMAAAAnAAcAAQADAAUAAAAnAAgAAQADAAMAAAAkAAoAAQADAAMAAAAhAAsAAQADAAUAAAAqAAYAAQACAAMAAAArAAYAAQACAAMAAAAsAAYAAQACAAMAAAAtAAYAAQAHAAMAAAAtAAcAAQAFAAUAAAAtAAgAAQAFAAUAAAAtAAsAAQAFAAUAAAApAAgAAQACAAQAAAApAAcAAQAEAAQAAAAoAAcAAQAEAAQAAAAoAAgAAQAEAAQAAAAoAAkAAQAFAAUAAAAnAAkAAQAEAAQAAAAmAAkAAQAEAAQAAAAmAAoAAQAEAAQAAAAlAAoAAQAEAAQAAAAlAAsAAQAEAAQAAAAkAAsAAQAEAAQAAAAjAAsAAQAEAAQAAAAiAAsAAQAEAAQAAAAmAAsAAQAEAAQAAAAnAAsAAQAEAAQAAAAnAAoAAQAEAAQAAAAoAAoAAQAFAAUAAAAoAAsAAQAFAAMAAAApAAsAAQACAAMAAAAqAAgAAQACAAQAAAAqAAcAAQAEAAQAAAArAAcAAQAEAAQAAAArAAgAAQACAAQAAAArAAsAAQACAAMAAAAqAAsAAQACAAMAAAAsAAsAAQADAAMAAAAsAAgAAQAEAAQAAAAsAAcAAQAEAAQAAAAlAAkAAQAEAAQAAAA=")
 tile_set = ExtResource("2_2xpkg")
+
+[node name="FakeTerrain" type="TileMapLayer" parent="TileMaps" unique_id=79339048]
+z_index = 2
+tile_map_data = PackedByteArray("AAAtAAkAAAAFAAIAAAAtAAoAAAAFAAIAAAAsAAkAAAADAAIAAAAsAAoAAAADAAIAAAA=")
+tile_set = SubResource("TileSet_64es3")
+
+[node name="Decoration" type="TileMapLayer" parent="TileMaps" unique_id=997876918]
+tile_map_data = PackedByteArray("AAAyAAsAAAADAAUAAAA=")
+tile_set = ExtResource("4_gwku7")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1576581248]
 
@@ -135,8 +148,4 @@ region_rect = Rect2(0, 0, 576, 208)
 [node name="Camera" parent="." unique_id=967735340 instance=ExtResource("9_jo4av")]
 position = Vector2(78, 144)
 limit_top = -3
-
-[node name="FakeTerrain" type="TileMapLayer" parent="." unique_id=79339048]
-z_index = 2
-tile_map_data = PackedByteArray("AAAtAAkAAAAFAAIAAAAtAAoAAAAFAAIAAAAsAAkAAAADAAIAAAAsAAoAAAADAAIAAAA=")
-tile_set = SubResource("TileSet_64es3")
+limit_right = 820
