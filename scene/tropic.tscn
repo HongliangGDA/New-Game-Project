@@ -69,11 +69,12 @@ motion_scale = Vector2(0.2, 0.1)
 motion_mirroring = Vector2(288, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/4-Background-clouds" unique_id=1901647421]
+texture_filter = 1
 texture_repeat = 2
 texture = ExtResource("6_pss51")
 centered = false
 region_enabled = true
-region_rect = Rect2(0, 0, 576, 208)
+region_rect = Rect2(0, 0, 576, 224)
 
 [node name="2-Water" type="ParallaxLayer" parent="ParallaxBackground" unique_id=840785453]
 motion_scale = Vector2(0.3, 0.15)
@@ -101,7 +102,8 @@ limit_top = -10000007
 limit_right = 624
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_bmxgx")]
-position = Vector2(556, 109)
+position = Vector2(91, 3)
+max_jump_count = 1
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("10_d18o5")]
 position = Vector2(638, 181)
