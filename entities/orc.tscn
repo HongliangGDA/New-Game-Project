@@ -2,6 +2,12 @@
 
 [ext_resource type="Script" uid="uid://7m0v6e4t3kf6" path="res://scripts/orc.gd" id="1_vb5lg"]
 [ext_resource type="Texture2D" uid="uid://dwnbhi0sbveyb" path="res://Sprite Pack 5/8 - Orc/Idle_(64 x 32).png" id="1_xejwb"]
+[ext_resource type="Texture2D" uid="uid://ipi2yabl7ox0" path="res://Sprite Pack 5/8 - Orc/Hurt_(64 x 32).png" id="2_m1tai"]
+[ext_resource type="Texture2D" uid="uid://c6gifdiqa5k21" path="res://Sprite Pack 5/8 - Orc/Walking_&_Blink_(64 x 32).png" id="4_nwr8m"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4iqia"]
+atlas = ExtResource("2_m1tai")
+region = Rect2(0, 0, 64, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_vb5lg"]
 atlas = ExtResource("1_xejwb")
@@ -31,8 +37,64 @@ region = Rect2(320, 0, 64, 32)
 atlas = ExtResource("1_xejwb")
 region = Rect2(384, 0, 64, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8ubxt"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j1y34"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(64, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6mmjs"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(128, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wpaq"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(192, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_afntt"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(256, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yahj3"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(320, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0576"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(384, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qqkgs"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(448, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ortq"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(512, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nak1h"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(576, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp6jm"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(640, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mqyno"]
+atlas = ExtResource("4_nwr8m")
+region = Rect2(704, 0, 64, 32)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_4iqia"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4iqia")
+}],
+"loop": true,
+"name": &"Hurt",
+"speed": 6.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_vb5lg")
@@ -54,9 +116,45 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jcmuc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8ubxt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j1y34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6mmjs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wpaq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_afntt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yahj3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0576")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qqkgs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ortq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nak1h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wp6jm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mqyno")
 }],
 "loop": true,
-"name": &"idle",
+"name": &"Walk",
 "speed": 5.0
 }]
 
@@ -70,8 +168,10 @@ collision_layer = 4
 script = ExtResource("1_vb5lg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=694095145]
+texture_filter = 3
 sprite_frames = SubResource("SpriteFrames_4iqia")
-animation = &"idle"
+animation = &"Hurt"
+frame_progress = 0.44604212
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1821312542]
 shape = SubResource("CapsuleShape2D_8ubxt")
