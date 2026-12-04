@@ -5,15 +5,16 @@ enum PlayerState {
 	walk,
 	jump,
 	landed,
-	blocking
+	blocking,
+	hurt
 }
 
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
 @export var max_speed = 180.0
-@export var acceleration = 100
-@export var deceleration = 100
+@export var acceleration = 400
+@export var deceleration = 400
 const JUMP_VELOCITY = -300.0
  
 var jump_count = 0
@@ -21,13 +22,7 @@ var jump_count = 0
 var direction = 0
 var status: PlayerState
 
-func move(delta):
-	update_direction()
-	
-	if direction:
-		velocity.x = move_toward(velocity.x, direction * max_speed, acceleration * delta)
-	else:
-		velocity.x = move_toward(velocity.x, 0, deceleration * delta)
+
 		
 func _ready() -> void:
 	go_to_idle_state()
@@ -48,6 +43,8 @@ func _physics_process(delta: float) -> void:
 			landed_state(delta)
 		PlayerState.blocking:
 			blocking_state(delta)
+		PlayerState.hurt:
+			hurt_state(delta)
 	move_and_slide()
 
 func go_to_idle_state():
@@ -68,6 +65,10 @@ func go_to_landed_state():
 	status = PlayerState.landed
 	anim.play("landed")
 
+func go_to_hurt_state():
+	status = PlayerState.hurt
+	anim.play("hurt")
+	velocity = Vector2.ZERO
 func go_to_blocking_state():
 	status = PlayerState.blocking
 	anim.play("blocking")
@@ -135,14 +136,23 @@ func landed_state(delta):
 		else:
 			go_to_walk_state()
 		return
-func blocking_state(delta):
+
+func hurt_state(_delta):
+	pass
+func blocking_state(_delta):
 	update_direction()
 	if Input.is_action_just_released("blocking"):
 		exit_from_blocking_state()
 		go_to_idle_state()
 		return 
 
-
+func move(delta):
+	update_direction()
+	
+	if direction:
+		velocity.x = move_toward(velocity.x, direction * max_speed, acceleration * delta)
+	else:
+		velocity.x = move_toward(velocity.x, 0, deceleration * delta)
 	
 func update_direction():
 	direction = Input.get_axis("left", "right")
@@ -154,3 +164,11 @@ func update_direction():
 
 func can_jump() -> bool:
 	return jump_count < max_jump_count
+
+
+func _on_hitbox_area_entered(area: Area2D) -> void:
+	if velocity.y > 0:
+		area.get_parent().queue_free()
+		go_to_jump_state()
+	else:
+		go_to_hurt_state()

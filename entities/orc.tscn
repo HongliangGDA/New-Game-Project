@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://bsqwp36kdilxb"]
+
+[ext_resource type="Script" uid="uid://7m0v6e4t3kf6" path="res://scripts/orc.gd" id="1_vb5lg"]
+[ext_resource type="Texture2D" uid="uid://dwnbhi0sbveyb" path="res://Sprite Pack 5/8 - Orc/Idle_(64 x 32).png" id="1_xejwb"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vb5lg"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2sww"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(64, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m1tai"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(128, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwr8m"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(192, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uet01"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(256, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1kwgt"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(320, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcmuc"]
+atlas = ExtResource("1_xejwb")
+region = Rect2(384, 0, 64, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4iqia"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vb5lg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2sww")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m1tai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwr8m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uet01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1kwgt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jcmuc")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8ubxt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vb5lg"]
+size = Vector2(23, 27)
+
+[node name="Orc" type="CharacterBody2D" unique_id=1687490708]
+collision_layer = 4
+script = ExtResource("1_vb5lg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=694095145]
+sprite_frames = SubResource("SpriteFrames_4iqia")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1821312542]
+shape = SubResource("CapsuleShape2D_8ubxt")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=1009298843]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1330603139]
+position = Vector2(0.5, 2.5)
+shape = SubResource("RectangleShape2D_vb5lg")
+debug_color = Color(0.7887977, 0.43067092, 1.92523e-07, 0.41960785)

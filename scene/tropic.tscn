@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://b2kr3je3m8jno" path="res://Seasonal Tilesets/3 - Tropics/Background parts/2 - Waters_version_2.png" id="8_7xb8y"]
 [ext_resource type="PackedScene" uid="uid://cvocpi28fx8wo" path="res://entities/camera.tscn" id="9_34ia6"]
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="10_d18o5"]
+[ext_resource type="PackedScene" uid="uid://bsqwp36kdilxb" path="res://entities/orc.tscn" id="11_t8vtq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7xb8y"]
 animations = [{
@@ -103,8 +104,8 @@ limit_right = 624
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_bmxgx")]
 position = Vector2(10, 177)
-acceleration = 400
-deceleration = 400
+acceleration = 200
+deceleration = 200
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("10_d18o5")]
 position = Vector2(638, 181)
@@ -113,5 +114,8 @@ next_level = "forest"
 [node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
 position = Vector2(0, -86)
 shape = SubResource("RectangleShape2D_d18o5")
+
+[node name="Orc" parent="." unique_id=1687490708 instance=ExtResource("11_t8vtq")]
+position = Vector2(65, 176)
 
 [editable path="LevelEnd"]
