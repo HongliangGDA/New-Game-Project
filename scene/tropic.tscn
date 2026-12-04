@@ -118,4 +118,13 @@ shape = SubResource("RectangleShape2D_d18o5")
 [node name="Orc" parent="." unique_id=1687490708 instance=ExtResource("11_t8vtq")]
 position = Vector2(65, 176)
 
+[node name="Orc2" parent="." unique_id=170586812 instance=ExtResource("11_t8vtq")]
+position = Vector2(198, 34)
+
+[node name="Orc3" parent="." unique_id=1428551884 instance=ExtResource("11_t8vtq")]
+position = Vector2(168, -98)
+
+[node name="Orc4" parent="." unique_id=251474371 instance=ExtResource("11_t8vtq")]
+position = Vector2(465, 176)
+
 [editable path="LevelEnd"]

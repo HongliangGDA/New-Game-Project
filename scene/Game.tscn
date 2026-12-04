@@ -31,4 +31,11 @@ next_level = "forest"
 position = Vector2(0, -45.5)
 shape = SubResource("RectangleShape2D_ripxc")
 
+[node name="TextEdit" type="TextEdit" parent="LevelEnd" unique_id=2020226315]
+offset_left = -384.0
+offset_top = -97.0
+offset_right = -146.0
+offset_bottom = -63.0
+text = "You can Double Jump"
+
 [editable path="LevelEnd"]
