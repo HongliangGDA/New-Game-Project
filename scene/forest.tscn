@@ -170,10 +170,10 @@ position = Vector2(787, 176)
 position = Vector2(567, 144)
 
 [node name="TextEdit" type="TextEdit" parent="." unique_id=782623459]
-offset_left = 51.0
-offset_top = -4.0
-offset_right = 289.0
-offset_bottom = 30.0
+offset_left = 1.0
+offset_right = 276.12128
+offset_bottom = 52.629364
+scale = Vector2(0.3162242, 0.39901674)
 text = "Jump to the head to kill orc"
 
 [editable path="LevelEnd"]
