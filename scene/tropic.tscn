@@ -103,6 +103,8 @@ limit_right = 624
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_bmxgx")]
 position = Vector2(10, 177)
+acceleration = 400
+deceleration = 400
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("10_d18o5")]
 position = Vector2(638, 181)
