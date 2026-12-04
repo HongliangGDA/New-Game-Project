@@ -3,6 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://dla7bp5w07p14" path="res://entities/player.tscn" id="1_t585p"]
 [ext_resource type="TileSet" uid="uid://cvtri1mvh5dga" path="res://tiles/terrain.tres" id="2_vg7sv"]
 [ext_resource type="TileSet" uid="uid://coupj2gqcqxp3" path="res://tiles/decoration.tres" id="3_ripxc"]
+[ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="4_vg7sv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ripxc"]
+size = Vector2(20, 111)
 
 [node name="Game" type="Node2D" unique_id=2145327435]
 
@@ -18,3 +22,13 @@ tile_set = ExtResource("2_vg7sv")
 [node name="Decoration" type="TileMapLayer" parent="Tiles" unique_id=1138564026]
 tile_map_data = PackedByteArray("AAARAAUAAAAFAAEAAAAPAAUAAAAFAAEAAAAIAAQAAAASAAQAAAAIAAUAAAASAAUAAAAIAAYAAAASAAUAAAAHAAQAAAARAAQAAAAGAAQAAAAQAAQAAAAFAAQAAAARAAQAAAAEAAQAAAAOAAQAAAAGAAgAAAAQAAUAAAAEAAgAAAAQAAUAAAAEAAcAAAAOAAUAAAAEAAYAAAAOAAUAAAAEAAUAAAAOAAUAAAAGAAcAAAAQAAUAAAAGAAYAAAAQAAUAAAAGAAUAAAAQAAUAAAADAAgAAAADAAUAAAAQAAYAAAABAAUAAAALAAYAAAABAAUAAAAFAAgAAAABAAUAAAACAAgAAAABAAUAAAASAAUAAAAFAAEAAAATAAYAAAABAAUAAAAUAAUAAAABAAEAAAAYAAQAAgAAAAAAAAAcAAYAAAABAAUAAAAdAAUAAAABAAEAAAA=")
 tile_set = ExtResource("3_ripxc")
+
+[node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("4_vg7sv")]
+position = Vector2(473, 101)
+next_level = "forest"
+
+[node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
+position = Vector2(0, -45.5)
+shape = SubResource("RectangleShape2D_ripxc")
+
+[editable path="LevelEnd"]

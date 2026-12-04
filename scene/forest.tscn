@@ -57,7 +57,10 @@ texture = ExtResource("10_jxvlp")
 sources/0 = SubResource("TileSetAtlasSource_gwku7")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_64es3"]
-size = Vector2(20, 195)
+size = Vector2(20, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmspj"]
+size = Vector2(20, 195.5)
 
 [node name="Forest" type="Node2D" unique_id=1243377389]
 metadata/_edit_vertical_guides_ = [820.0]
@@ -77,7 +80,7 @@ tile_map_data = PackedByteArray("AAAtAAkAAAAFAAIAAAAtAAoAAAAFAAIAAAAsAAkAAAADAAI
 tile_set = SubResource("TileSet_64es3")
 
 [node name="Decoration" type="TileMapLayer" parent="TileMaps" unique_id=997876918]
-tile_map_data = PackedByteArray("AAAyAAsAAAADAAUAAAA=")
+tile_map_data = PackedByteArray("AAAyAAsAAAADAAUAAAAqAAoAAAABAAUAAAArAAoAAAABAAUAAAA=")
 tile_set = ExtResource("4_gwku7")
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1576581248]
@@ -159,7 +162,16 @@ position = Vector2(833, 182)
 next_level = "tropic"
 
 [node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
-position = Vector2(0, -87.5)
+position = Vector2(-168, -23)
 shape = SubResource("RectangleShape2D_64es3")
 
+[node name="LevelEnd2" parent="." unique_id=903595007 instance=ExtResource("12_64es3")]
+position = Vector2(851, 183)
+next_level = "tropic"
+
+[node name="CollisionShape2D" parent="LevelEnd2" index="0" unique_id=1518570852]
+position = Vector2(2, -88.75)
+shape = SubResource("RectangleShape2D_kmspj")
+
 [editable path="LevelEnd"]
+[editable path="LevelEnd2"]
