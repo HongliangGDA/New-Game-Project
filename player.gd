@@ -3,7 +3,8 @@ extends CharacterBody2D
 enum PlayerState {
 	idle,
 	walk,
-	jump
+	jump,
+	blocking
 }
 
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
@@ -27,8 +28,9 @@ func _physics_process(delta: float) -> void:
 		PlayerState.walk:
 			walk_state()
 		PlayerState.jump:
-			jump_State()
-			
+			jump_state()
+		PlayerState.blocking:
+			blocking_state()
 	move_and_slide()
 
 func go_to_idle_state():
@@ -43,6 +45,10 @@ func go_to_jump_state():
 	status = PlayerState.jump
 	anim.play("jump")
 	velocity.y = JUMP_VELOCITY
+	
+func go_to_blocking_state():
+	status = PlayerState.blocking
+	anim.play("blocking")
 
 func idle_state():
 	move()
@@ -53,7 +59,11 @@ func idle_state():
 	if Input.is_action_just_pressed("jump"):
 		go_to_jump_state()
 		return
-	
+		
+		
+	if Input.is_action_just_pressed("blocking"):
+		go_to_blocking_state()
+		return
 func walk_state():
 	move()
 	if velocity.x == 0:
@@ -67,7 +77,7 @@ func walk_state():
 	
 	
 	
-func jump_State():
+func jump_state():
 	move()
 	if is_on_floor():
 		if velocity.x == 0:
@@ -75,7 +85,11 @@ func jump_State():
 		else:
 			go_to_walk_state()
 		return
-
+		
+func blocking_state():
+	if Input.is_action_just_released("blocking"):
+		go_to_idle_state()
+		return 
 
 func move():
 	var direction := Input.get_axis("left", "right")
