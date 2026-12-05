@@ -4,7 +4,6 @@ enum OrcState {walk, hurt}
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hitbox: Area2D = $Hitbox
 @onready var wall_detector: RayCast2D = $WallDetector
-@onready var ground_detector: RayCast2D = $GroundDetector
 
 const SPEED = -60.0
 const JUMP_VELOCITY = -400.0
@@ -48,9 +47,6 @@ func walk_state(_delta):
 		scale.x *= -1 
 		direction *= -1  
 		
-	if not ground_detector.is_colliding():
-		scale.x *= -1 
-		direction *= -1 
 
 func hurt_state(_delta):
 	pass 

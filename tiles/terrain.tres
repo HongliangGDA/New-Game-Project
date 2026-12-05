@@ -13,6 +13,12 @@ tile_data = PackedInt32Array(0, 589827, 3, 1, 655363, 3, 2, 786435, 3, 3, 851971
 [sub_resource type="TileMapPattern" id="TileMapPattern_4mtcj"]
 tile_data = PackedInt32Array(0, 589825, 3, 1, 655361, 3, 2, 851969, 3)
 
+[sub_resource type="TileMapPattern" id="TileMapPattern_nl455"]
+tile_data = PackedInt32Array(262144, 65537, 3, 327680, 196609, 5, 262145, 131073, 3, 327681, 262145, 4, 262146, 131073, 3, 327682, 262145, 4, 131075, 65537, 3, 196611, 196609, 5, 262147, 196609, 3, 327683, 262145, 4, 131076, 131073, 3, 196612, 262145, 4, 262148, 262145, 4, 327684, 262145, 4, 131077, 131073, 3, 196613, 262145, 4, 262149, 262145, 4, 327685, 262145, 4, 6, 65537, 3, 65542, 196609, 5, 131078, 196609, 3, 196614, 262145, 4, 262150, 262145, 4, 327686, 262145, 4, 7, 131073, 3, 65543, 262145, 4, 131079, 262145, 4, 196615, 327681, 5, 262151, 327681, 5, 327687, 327681, 3, 8, 131073, 3, 65544, 262145, 4, 131080, 131073, 4, 327688, 131073, 3, 9, 131073, 3, 65545, 262145, 4, 131081, 131073, 4, 327689, 131073, 3, 10, 131073, 3, 65546, 262145, 4, 131082, 131073, 4, 327690, 131073, 3, 11, 131073, 3, 65547, 262145, 4, 131083, 262145, 4, 327691, 458753, 3, 12, 458753, 3, 65548, 327681, 5, 131084, 327681, 5)
+
+[sub_resource type="TileMapPattern" id="TileMapPattern_n2wv8"]
+tile_data = PackedInt32Array(0, 65537, 3, 65536, 196609, 5, 131072, 196609, 5, 196608, 196609, 5, 262144, 196609, 5, 327680, 196609, 5, 1, 327681, 1, 65537, 327681, 5, 131073, 327681, 5, 196609, 327681, 5, 262145, 327681, 5, 327681, 327681, 5)
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u44n3"]
 resource_name = "Grassland"
 texture = ExtResource("1_udkip")
@@ -88,12 +94,13 @@ texture = ExtResource("2_8t5ty")
 4:1/0 = 0
 4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.68453217, -8, 0.4866867)
 11:1/0 = 0
-11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.09892082, -8, 0.19784355)
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -8, -8, -8)
 11:1/0/physics_layer_0/polygon_0/one_way = true
 3:2/0 = 0
 4:2/0 = 0
 5:2/0 = 0
 11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -8, -8, -8)
 1:3/0 = 0
 1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:3/0 = 0
@@ -113,6 +120,7 @@ texture = ExtResource("2_8t5ty")
 10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.09892082, -8, 0.19784355)
 10:3/0/physics_layer_0/polygon_0/one_way = true
 11:3/0 = 0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -8, -8, -8)
 12:3/0 = 0
 12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.09892082, -8, 0.19784355)
 12:3/0/physics_layer_0/polygon_0/one_way = true
@@ -120,7 +128,7 @@ texture = ExtResource("2_8t5ty")
 13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.09892082, -8, 0.19784355)
 13:3/0/physics_layer_0/polygon_0/one_way = true
 15:3/0 = 0
-15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 0.09892082, -8, 0.19784355)
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 7.4191723, -8, 8)
 15:3/0/physics_layer_0/polygon_0/one_way = true
 1:4/0 = 0
 1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
@@ -137,6 +145,7 @@ texture = ExtResource("2_8t5ty")
 7:4/0 = 0
 7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 11:4/0 = 0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -8, -8, -8)
 3:5/0 = 0
 3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:5/0 = 0
@@ -144,6 +153,7 @@ texture = ExtResource("2_8t5ty")
 5:5/0 = 0
 5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 11:5/0 = 0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -8, -8, -8)
 3:6/0 = 0
 3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 4:6/0 = 0
@@ -245,3 +255,5 @@ sources/3 = SubResource("TileSetAtlasSource_selcm")
 pattern_0 = SubResource("TileMapPattern_8t5ty")
 pattern_1 = SubResource("TileMapPattern_selcm")
 pattern_2 = SubResource("TileMapPattern_4mtcj")
+pattern_3 = SubResource("TileMapPattern_nl455")
+pattern_4 = SubResource("TileMapPattern_n2wv8")

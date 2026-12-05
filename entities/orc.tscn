@@ -242,7 +242,3 @@ debug_color = Color(0.7887977, 0.43067092, 1.92523e-07, 0.41960785)
 [node name="WallDetector" type="RayCast2D" parent="." unique_id=1365988812]
 position = Vector2(0, 13)
 target_position = Vector2(-25, 0)
-
-[node name="GroundDetector" type="RayCast2D" parent="." unique_id=254428905]
-position = Vector2(-13, -3)
-target_position = Vector2(0, 17)
