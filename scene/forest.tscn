@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dwf74q3m6nhxq" path="res://Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="10_jxvlp"]
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="12_64es3"]
 [ext_resource type="PackedScene" uid="uid://bsqwp36kdilxb" path="res://entities/orc.tscn" id="13_kmspj"]
+[ext_resource type="PackedScene" uid="uid://2fddqirdvi3b" path="res://entities/crocodile.tscn" id="14_ja8kk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
 texture = ExtResource("10_jxvlp")
@@ -64,7 +65,7 @@ size = Vector2(145, 20)
 metadata/_edit_vertical_guides_ = [820.0]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_e2knd")]
-position = Vector2(1783, -194)
+position = Vector2(31, 180)
 
 [node name="TileMaps" type="Node" parent="." unique_id=1430460947]
 
@@ -220,5 +221,8 @@ position = Vector2(2436, 175)
 
 [node name="Orc13" parent="." unique_id=480898632 instance=ExtResource("13_kmspj")]
 position = Vector2(1562, -42)
+
+[node name="crocodile" parent="." unique_id=1187375533 instance=ExtResource("14_ja8kk")]
+position = Vector2(105, 181)
 
 [editable path="LevelEnd"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dla7bp5w07p14"]
 
-[ext_resource type="Script" uid="uid://c3ubxpp10k6x6" path="res://player.gd" id="1_merdl"]
+[ext_resource type="Script" uid="uid://c3ubxpp10k6x6" path="res://Player.gd" id="1_merdl"]
 [ext_resource type="Texture2D" uid="uid://cafjqjbopljw" path="res://sprites/3 - Big Red/Idle_(32 x 32).png" id="2_b0kkn"]
 [ext_resource type="Texture2D" uid="uid://dmg8ms4xh3kun" path="res://sprites/3 - Big Red/Facing_Player_(32 x 32).png" id="2_i623q"]
 [ext_resource type="Texture2D" uid="uid://ca42r1r630f57" path="res://sprites/3 - Big Red/Blocking_(32 x 32).png" id="2_qly61"]
@@ -165,6 +165,8 @@ sprite_frames = SubResource("SpriteFrames_ef06p")
 animation = &"hurt"
 
 [node name="Hitbox" type="Area2D" parent="." unique_id=1198159656]
+collision_layer = 3
+collision_mask = 5
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=1372732316]
 position = Vector2(1, 4)

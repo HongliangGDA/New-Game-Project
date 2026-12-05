@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="2D plantformer"
-run/main_scene="uid://cqtsi32kx0rpa"
+run/main_scene="uid://bd6mmphck7kcp"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

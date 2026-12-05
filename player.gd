@@ -12,9 +12,7 @@ enum PlayerState {
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
-@export var max_speed = 180.0
-@export var acceleration = 400
-@export var deceleration = 400
+@export var max_speed = 100.0
 const JUMP_VELOCITY = -300.0
  
 var jump_count = 0
@@ -146,13 +144,9 @@ func blocking_state(_delta):
 		go_to_idle_state()
 		return 
 
-func move(delta):
+func move(_delta):
 	update_direction()
-	
-	if direction:
-		velocity.x = move_toward(velocity.x, direction * max_speed, acceleration * delta)
-	else:
-		velocity.x = move_toward(velocity.x, 0, deceleration * delta)
+	velocity.x = direction * max_speed
 	
 func update_direction():
 	direction = Input.get_axis("left", "right")
