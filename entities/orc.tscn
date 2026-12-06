@@ -217,7 +217,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vb5lg"]
 size = Vector2(23, 27)
 
-[node name="Orc" type="CharacterBody2D" unique_id=1687490708]
+[node name="Orc" type="CharacterBody2D" unique_id=1687490708 groups=["Enemy"]]
 collision_layer = 4
 script = ExtResource("1_vb5lg")
 

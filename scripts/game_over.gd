@@ -9,4 +9,3 @@ func show_game_over():
 
 func _on_restart_button_pressed():
 	get_tree().paused = false
-	killzone.restart_level()

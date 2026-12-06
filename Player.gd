@@ -19,9 +19,31 @@ var jump_count = 0
 @export var max_jump_count = 2
 var direction = 0
 var status: PlayerState
-
+var is_dead = false
 
 		
+func respawn():
+	if CheckpointManager.has_checkpoint:
+		global_position = CheckpointManager.last_checkpoint
+
+	velocity = Vector2.ZERO
+	jump_count = 0
+	is_dead = false
+
+	set_physics_process(true)
+	go_to_idle_state()
+func die():
+	if is_dead:
+		return
+
+	is_dead = true
+	set_physics_process(false)
+	velocity = Vector2.ZERO
+	anim.play("hurt")
+
+	await get_tree().create_timer(1.0).timeout
+
+	respawn()
 func _ready() -> void:
 	go_to_idle_state()
 
@@ -161,9 +183,16 @@ func can_jump() -> bool:
 
 
 func _on_hitbox_area_entered(area: Area2D) -> void:
+	var enemy = area.get_parent()
+
+	if not enemy.is_in_group("Enemy"):
+		return
+
+	if is_dead:
+		return
+
 	if velocity.y > 0:
-		area.get_parent().take_damage()
+		enemy.take_damage()
 		go_to_jump_state()
 	else:
-		# player dies 
-		go_to_hurt_state()
+		die()

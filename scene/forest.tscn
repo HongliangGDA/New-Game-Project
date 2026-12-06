@@ -14,6 +14,7 @@
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="12_64es3"]
 [ext_resource type="PackedScene" uid="uid://bsqwp36kdilxb" path="res://entities/orc.tscn" id="13_kmspj"]
 [ext_resource type="PackedScene" uid="uid://dpehx0utxu7sc" path="res://entities/squirmy_wormy.tscn" id="14_ja8kk"]
+[ext_resource type="PackedScene" uid="uid://b37dv84jkrx7j" path="res://checkpoint.tscn" id="15_boiax"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
 texture = ExtResource("10_jxvlp")
@@ -248,6 +249,9 @@ position = Vector2(2062, -6)
 
 [node name="squirmy wormy3" parent="LevelEnd2" unique_id=121721455 instance=ExtResource("14_ja8kk")]
 position = Vector2(2733, -8)
+
+[node name="checkpoint" parent="LevelEnd2" unique_id=133264280 instance=ExtResource("15_boiax")]
+position = Vector2(375, -48)
 
 [editable path="LevelEnd"]
 [editable path="LevelEnd2"]
