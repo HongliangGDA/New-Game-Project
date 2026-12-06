@@ -13,7 +13,6 @@
 [ext_resource type="Texture2D" uid="uid://dwf74q3m6nhxq" path="res://Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="10_jxvlp"]
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="12_64es3"]
 [ext_resource type="PackedScene" uid="uid://bsqwp36kdilxb" path="res://entities/orc.tscn" id="13_kmspj"]
-[ext_resource type="PackedScene" uid="uid://2fddqirdvi3b" path="res://entities/crocodile.tscn" id="14_ja8kk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
 texture = ExtResource("10_jxvlp")
@@ -60,6 +59,9 @@ sources/0 = SubResource("TileSetAtlasSource_gwku7")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_kmspj"]
 size = Vector2(145, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ja8kk"]
+size = Vector2(3, 196)
 
 [node name="Forest" type="Node2D" unique_id=1243377389]
 metadata/_edit_vertical_guides_ = [820.0]
@@ -186,9 +188,10 @@ position = Vector2(726, 84)
 position = Vector2(1252, 177)
 
 [node name="TextEdit" type="TextEdit" parent="." unique_id=782623459]
-offset_left = 1.0
-offset_right = 276.12128
-offset_bottom = 52.629364
+offset_left = 178.0
+offset_top = 4.0
+offset_right = 453.12128
+offset_bottom = 56.629364
 scale = Vector2(0.3162242, 0.39901674)
 text = "Jump to the head to kill orc"
 
@@ -222,7 +225,19 @@ position = Vector2(2436, 175)
 [node name="Orc13" parent="." unique_id=480898632 instance=ExtResource("13_kmspj")]
 position = Vector2(1562, -42)
 
-[node name="crocodile" parent="." unique_id=1187375533 instance=ExtResource("14_ja8kk")]
-position = Vector2(105, 181)
+[node name="LevelEnd2" parent="." unique_id=2007615652 instance=ExtResource("12_64es3")]
+position = Vector2(10, 187)
+next_level = "forest"
+
+[node name="CollisionShape2D" parent="LevelEnd2" index="0" unique_id=1518570852]
+position = Vector2(-8.5, -88)
+shape = SubResource("RectangleShape2D_ja8kk")
+
+[node name="Orc" parent="LevelEnd2" unique_id=1165610716 instance=ExtResource("13_kmspj")]
+position = Vector2(2812, -10)
+
+[node name="Orc2" parent="LevelEnd2" unique_id=1666682395 instance=ExtResource("13_kmspj")]
+position = Vector2(2463, -7)
 
 [editable path="LevelEnd"]
+[editable path="LevelEnd2"]

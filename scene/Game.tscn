@@ -6,12 +6,15 @@
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="4_vg7sv"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ripxc"]
-size = Vector2(20, 111)
+size = Vector2(20, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vg7sv"]
+size = Vector2(7, 20)
 
 [node name="Game" type="Node2D" unique_id=2145327435]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_t585p")]
-position = Vector2(19, 116)
+position = Vector2(22, 129)
 
 [node name="Tiles" type="Node2D" parent="." unique_id=575729614]
 
@@ -24,11 +27,11 @@ tile_map_data = PackedByteArray("AAARAAUAAAAFAAEAAAAPAAUAAAAFAAEAAAAIAAQAAAASAAQ
 tile_set = ExtResource("3_ripxc")
 
 [node name="LevelEnd" parent="." unique_id=1775241254 instance=ExtResource("4_vg7sv")]
-position = Vector2(473, 101)
+position = Vector2(368, 103)
 next_level = "forest"
 
 [node name="CollisionShape2D" parent="LevelEnd" index="0" unique_id=1518570852]
-position = Vector2(0, -45.5)
+position = Vector2(0, -6)
 shape = SubResource("RectangleShape2D_ripxc")
 
 [node name="TextEdit" type="TextEdit" parent="LevelEnd" unique_id=2020226315]
@@ -39,4 +42,13 @@ offset_bottom = -61.0
 scale = Vector2(0.37621775, 0.49136427)
 text = "You can Double Jump"
 
+[node name="LevelEnd2" parent="." unique_id=1028687369 instance=ExtResource("4_vg7sv")]
+position = Vector2(6, 133)
+next_level = "Game"
+
+[node name="CollisionShape2D" parent="LevelEnd2" index="0" unique_id=1518570852]
+position = Vector2(-3, 1)
+shape = SubResource("RectangleShape2D_vg7sv")
+
 [editable path="LevelEnd"]
+[editable path="LevelEnd2"]

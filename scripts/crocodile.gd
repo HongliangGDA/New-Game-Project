@@ -6,10 +6,11 @@ extends CharacterBody2D
 @onready var head_area: Area2D = $HeadArea
 @onready var body_hitbox: Area2D = $BodyHitbox
 
-@export var swim_speed: float = 40.0
+@export var swim_speed: float = 60.0
 @export var chase_speed: float = 80.0
 @export var swim_distance: float = 60.0
 @export var attack_distance: float = 35.0
+@onready var wall_ray: RayCast2D = $WallRay
 var player: CharacterBody2D = null
 var start_position_x: float
 var direction: float = -1.0
@@ -40,12 +41,14 @@ func _physics_process(_delta: float) -> void:
 
 
 func swim() -> void:
-	velocity.x = direction * swim_speed
+	if wall_ray.is_colliding():
+		direction *= -1
 
-	if global_position.x < start_position_x - swim_distance:
-		direction = 1.0
-	elif global_position.x > start_position_x + swim_distance:
-		direction = -1.0
+		# Move the ray to the opposite direction
+		wall_ray.target_position.x = abs(wall_ray.target_position.x) * direction
+		wall_ray.force_raycast_update()
+
+	velocity.x = direction * swim_speed
 
 	anim.play("swim")
 	anim.flip_h = direction > 0
