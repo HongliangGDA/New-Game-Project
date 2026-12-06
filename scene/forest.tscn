@@ -69,7 +69,7 @@ size = Vector2(3, 196)
 metadata/_edit_vertical_guides_ = [820.0]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_e2knd")]
-position = Vector2(31, 180)
+position = Vector2(1118, 162)
 
 [node name="TileMaps" type="Node" parent="." unique_id=1430460947]
 
@@ -250,8 +250,8 @@ position = Vector2(2062, -6)
 [node name="squirmy wormy3" parent="LevelEnd2" unique_id=121721455 instance=ExtResource("14_ja8kk")]
 position = Vector2(2733, -8)
 
-[node name="checkpoint" parent="LevelEnd2" unique_id=133264280 instance=ExtResource("15_boiax")]
-position = Vector2(375, -48)
+[node name="checkpoint" parent="." unique_id=133264280 instance=ExtResource("15_boiax")]
+position = Vector2(1384, 93)
 
 [editable path="LevelEnd"]
 [editable path="LevelEnd2"]

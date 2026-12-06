@@ -1,14 +1,23 @@
 [gd_scene format=3 uid="uid://b37dv84jkrx7j"]
 
 [ext_resource type="Script" uid="uid://jqng2txugfgl" path="res://scripts/checkpoint.gd" id="1_luqgl"]
+[ext_resource type="Texture2D" uid="uid://b4kp6wd5p3h4g" path="res://tiles/Checkpoint.png" id="2_r6hke"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_luqgl"]
+size = Vector2(139.3, 79.983955)
 
-[node name="checkpoint" type="Area2D" unique_id=133264280]
+[node name="checkpoint" type="Area2D" unique_id=133264280 groups=["Player"]]
 collision_mask = 7
 script = ExtResource("1_luqgl")
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=695997261]
+position = Vector2(-11.000012, -11.312501)
+scale = Vector2(0.035060998, 0.03784404)
+texture = ExtResource("2_r6hke")
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1413352554]
+position = Vector2(-8.485294, -11.13304)
+scale = Vector2(0.29411763, 0.5467836)
 shape = SubResource("RectangleShape2D_luqgl")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
