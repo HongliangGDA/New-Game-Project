@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://d6oabtjwpyoi"]
+
+[ext_resource type="FontFile" uid="uid://6xehxp6q26gq" path="res://GrapeSoda.ttf" id="1_y26ei"]
+[ext_resource type="Script" uid="uid://c23j4vobxjoma" path="res://scripts/game_over.gd" id="1_yxx3c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yxx3c"]
+bg_color = Color(0.97121984, 0.9808467, 0.9991067, 1)
+
+[node name="GameOver" type="CanvasLayer" unique_id=921429321]
+process_mode = 3
+script = ExtResource("1_yxx3c")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1244124492]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12041845, 0.12041845, 0.12041845, 1)
+
+[node name="Label" type="Label" parent="." unique_id=897600496]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -35.0
+offset_top = 3.0
+offset_right = 52.0
+offset_bottom = 52.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_y26ei")
+text = "Game Over
+"
+
+[node name="Button" type="Button" parent="." unique_id=1036148819]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -52.0
+offset_top = -18.0
+offset_right = 52.5
+offset_bottom = 27.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_y26ei")
+theme_override_styles/normal = SubResource("StyleBoxFlat_yxx3c")
+text = "Restart"

@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dwf74q3m6nhxq" path="res://Seasonal Tilesets/2 - Autumn Forest/Terrain (16 x 16).png" id="10_jxvlp"]
 [ext_resource type="PackedScene" uid="uid://cysxylstg7r0h" path="res://entities/level_end.tscn" id="12_64es3"]
 [ext_resource type="PackedScene" uid="uid://bsqwp36kdilxb" path="res://entities/orc.tscn" id="13_kmspj"]
+[ext_resource type="PackedScene" uid="uid://dpehx0utxu7sc" path="res://entities/squirmy_wormy.tscn" id="14_ja8kk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gwku7"]
 texture = ExtResource("10_jxvlp")
@@ -238,6 +239,15 @@ position = Vector2(2812, -10)
 
 [node name="Orc2" parent="LevelEnd2" unique_id=1666682395 instance=ExtResource("13_kmspj")]
 position = Vector2(2463, -7)
+
+[node name="squirmy wormy" parent="LevelEnd2" unique_id=1539238855 instance=ExtResource("14_ja8kk")]
+position = Vector2(2358, -6)
+
+[node name="squirmy wormy2" parent="LevelEnd2" unique_id=2105929458 instance=ExtResource("14_ja8kk")]
+position = Vector2(2062, -6)
+
+[node name="squirmy wormy3" parent="LevelEnd2" unique_id=121721455 instance=ExtResource("14_ja8kk")]
+position = Vector2(2733, -8)
 
 [editable path="LevelEnd"]
 [editable path="LevelEnd2"]

@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://dpehx0utxu7sc"]
+
+[ext_resource type="Texture2D" uid="uid://rpgb5bxe4dyj" path="res://Sprite Pack 5/4 - Squirmy Wormy/Hurt_(32 x 32).png" id="1_a04iu"]
+[ext_resource type="Script" uid="uid://bafsffmviydj4" path="res://scripts/squirmy_wormy.gd" id="1_ju0fe"]
+[ext_resource type="Texture2D" uid="uid://db170llrqtpl1" path="res://Sprite Pack 5/4 - Squirmy Wormy/Movement_(32 x 32).png" id="2_ju0fe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m0rlc"]
+atlas = ExtResource("2_ju0fe")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oguvo"]
+atlas = ExtResource("2_ju0fe")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g3hty"]
+atlas = ExtResource("2_ju0fe")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axmog"]
+atlas = ExtResource("1_a04iu")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gdlkl"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m0rlc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oguvo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g3hty")
+}],
+"loop": true,
+"name": &"Walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axmog")
+}],
+"loop": true,
+"name": &"hurt",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kv5ua"]
+size = Vector2(25, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ju0fe"]
+size = Vector2(20, 3)
+
+[node name="squirmy wormy" type="CharacterBody2D" unique_id=1539238855]
+script = ExtResource("1_ju0fe")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=34918016]
+sprite_frames = SubResource("SpriteFrames_gdlkl")
+animation = &"Walk"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1523998633]
+position = Vector2(0, 9)
+shape = SubResource("RectangleShape2D_kv5ua")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=450926760]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=799616327]
+position = Vector2(1, 11)
+shape = SubResource("RectangleShape2D_ju0fe")
+
+[node name="WallDetector" type="RayCast2D" parent="." unique_id=2078887460]
+position = Vector2(-12, 13)
+target_position = Vector2(-5, 0)
