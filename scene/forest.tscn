@@ -69,7 +69,7 @@ size = Vector2(3, 196)
 metadata/_edit_vertical_guides_ = [820.0]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_e2knd")]
-position = Vector2(1118, 162)
+position = Vector2(33, 180)
 
 [node name="TileMaps" type="Node" parent="." unique_id=1430460947]
 

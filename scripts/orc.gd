@@ -11,10 +11,20 @@ const JUMP_VELOCITY = -400.0
 var status: OrcState
 
 var direction = 1 
+var starting_position: Vector2
+var starting_direction: int
+var starting_scale: Vector2
+var starting_hitbox_mode: Node.ProcessMode
 
 func _ready() -> void:
-	go_to_walk_state()
+	starting_position = global_position
+	starting_direction = direction
+	starting_scale = scale
+	starting_hitbox_mode = hitbox.process_mode
 
+	add_to_group("Enemy")
+
+	go_to_walk_state()
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
@@ -53,3 +63,18 @@ func hurt_state(_delta):
 	
 func take_damage():
 	go_to_hurt_state()
+
+func reset_enemy():
+	global_position = starting_position
+
+	velocity = Vector2.ZERO
+	direction = starting_direction
+	scale = starting_scale
+
+	hitbox.process_mode = starting_hitbox_mode
+
+	show()
+	set_physics_process(true)
+	set_process(true)
+
+	go_to_walk_state()

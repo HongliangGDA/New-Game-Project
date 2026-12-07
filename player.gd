@@ -26,6 +26,11 @@ func respawn():
 	if CheckpointManager.has_checkpoint:
 		global_position = CheckpointManager.last_checkpoint
 
+	# Reset all enemies
+	for enemy in get_tree().get_nodes_in_group("Enemy"):
+		if enemy.has_method("reset_enemy"):
+			enemy.reset_enemy()
+
 	velocity = Vector2.ZERO
 	jump_count = 0
 	is_dead = false

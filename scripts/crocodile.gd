@@ -12,13 +12,19 @@ extends CharacterBody2D
 @export var attack_distance: float = 35.0
 @onready var wall_ray: RayCast2D = $WallRay
 var player: CharacterBody2D = null
-var start_position_x: float
+var start_position: Vector2
+var start_direction: float
+var start_ray_position: Vector2
 var direction: float = -1.0
 var defeated: bool = false
 var is_attacking: bool = false
+
 func _ready() -> void:
-	start_position_x = global_position.x
-	add_to_group("crocodile")
+	start_position = global_position
+	start_direction = direction
+	start_ray_position = wall_ray.target_position
+
+	add_to_group("Enemy")
 
 	detection.body_entered.connect(_on_detection_body_entered)
 	detection.body_exited.connect(_on_detection_body_exited)
@@ -107,6 +113,31 @@ func take_damage() -> void:
 	body_hitbox.set_deferred("monitorable", false)
 
 	anim.play("hurt")
-
 	await anim.animation_finished
-	queue_free()
+
+	hide()
+	set_physics_process(false)
+
+func reset_enemy() -> void:
+	defeated = false
+	is_attacking = false
+
+	global_position = start_position
+	direction = start_direction
+	velocity = Vector2.ZERO
+	player = null
+
+	wall_ray.target_position = start_ray_position
+	wall_ray.force_raycast_update()
+
+	show()
+	set_physics_process(true)
+
+	detection.set_deferred("monitoring", true)
+	head_area.set_deferred("monitoring", true)
+	body_hitbox.set_deferred("monitoring", true)
+
+	head_area.set_deferred("monitorable", true)
+	body_hitbox.set_deferred("monitorable", true)
+
+	anim.play("swim")
