@@ -128,7 +128,7 @@ shape = SubResource("RectangleShape2D_t8vtq")
 position = Vector2(375, 193)
 
 [node name="crocodile2" parent="." unique_id=948317172 instance=ExtResource("11_t8vtq")]
-position = Vector2(284, 188)
+position = Vector2(284, 193)
 
 [node name="crocodile3" parent="." unique_id=652866541 instance=ExtResource("11_t8vtq")]
 position = Vector2(211, 192)
@@ -155,9 +155,12 @@ position = Vector2(1452, 188)
 position = Vector2(136, 181)
 
 [node name="checkpoint2" parent="." unique_id=133264280 instance=ExtResource("12_ei81g")]
-position = Vector2(1225, 190)
+position = Vector2(884, 182)
 
 [node name="DeathZone" parent="." unique_id=1353095382 instance=ExtResource("13_ytc0w")]
 position = Vector2(130, 99)
+
+[node name="crocodile10" parent="." unique_id=1187375533 instance=ExtResource("11_t8vtq")]
+position = Vector2(2029, 193)
 
 [editable path="LevelEnd2"]
