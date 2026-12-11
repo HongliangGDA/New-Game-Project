@@ -10,7 +10,7 @@
 size = Vector2(20, 32)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vg7sv"]
-size = Vector2(7, 20)
+size = Vector2(7, 143)
 
 [sub_resource type="LabelSettings" id="LabelSettings_ripxc"]
 
@@ -45,7 +45,7 @@ position = Vector2(6, 133)
 next_level = "Game"
 
 [node name="CollisionShape2D" parent="LevelEnd2" index="0" unique_id=1518570852]
-position = Vector2(-3, 1)
+position = Vector2(-3, -60.5)
 shape = SubResource("RectangleShape2D_vg7sv")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1263551572]
