@@ -189,19 +189,8 @@ position = Vector2(726, 84)
 [node name="Orc2" parent="." unique_id=899734886 instance=ExtResource("13_kmspj")]
 position = Vector2(1252, 177)
 
-[node name="TextEdit" type="TextEdit" parent="." unique_id=782623459]
-offset_left = 178.0
-offset_top = 4.0
-offset_right = 453.12128
-offset_bottom = 56.629364
-scale = Vector2(0.3162242, 0.39901674)
-text = "Jump to the head to kill orc"
-
 [node name="Orc3" parent="." unique_id=1582975667 instance=ExtResource("13_kmspj")]
 position = Vector2(680, 165)
-
-[node name="Orc4" parent="." unique_id=2069830779 instance=ExtResource("13_kmspj")]
-position = Vector2(1411, 83)
 
 [node name="Orc5" parent="." unique_id=1320639247 instance=ExtResource("13_kmspj")]
 position = Vector2(2018, -205)
@@ -247,11 +236,18 @@ position = Vector2(2358, -6)
 [node name="squirmy wormy2" parent="LevelEnd2" unique_id=2105929458 instance=ExtResource("14_ja8kk")]
 position = Vector2(2062, -6)
 
-[node name="squirmy wormy3" parent="LevelEnd2" unique_id=121721455 instance=ExtResource("14_ja8kk")]
-position = Vector2(2733, -8)
-
 [node name="checkpoint" parent="." unique_id=133264280 instance=ExtResource("15_boiax")]
 position = Vector2(1384, 93)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=217067165]
+follow_viewport_enabled = true
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1802294983]
+offset_left = 89.0
+offset_top = 3.0
+offset_right = 309.0
+offset_bottom = 26.0
+text = "Jump on Orc head to kill him"
 
 [editable path="LevelEnd"]
 [editable path="LevelEnd2"]

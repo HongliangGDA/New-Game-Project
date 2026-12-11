@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dla7bp5w07p14"]
 
-[ext_resource type="Script" uid="uid://c3ubxpp10k6x6" path="res://player.gd" id="1_merdl"]
+[ext_resource type="Script" uid="uid://c3ubxpp10k6x6" path="res://Player.gd" id="1_merdl"]
 [ext_resource type="Texture2D" uid="uid://cafjqjbopljw" path="res://sprites/3 - Big Red/Idle_(32 x 32).png" id="2_b0kkn"]
 [ext_resource type="Texture2D" uid="uid://dmg8ms4xh3kun" path="res://sprites/3 - Big Red/Facing_Player_(32 x 32).png" id="2_i623q"]
 [ext_resource type="Texture2D" uid="uid://ca42r1r630f57" path="res://sprites/3 - Big Red/Blocking_(32 x 32).png" id="2_qly61"]
@@ -10,8 +10,8 @@
 [ext_resource type="Texture2D" uid="uid://ohmix6ijq7v5" path="res://sprites/3 - Big Red/Landed_(32 x 32).png" id="5_qsoyl"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_u3f3p"]
-radius = 6.0
-height = 22.0
+radius = 8.0
+height = 16.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_e4p34"]
 atlas = ExtResource("2_b0kkn")
@@ -156,7 +156,7 @@ script = ExtResource("1_merdl")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=603156747]
 z_index = 2
-position = Vector2(0, 6)
+position = Vector2(0, 8)
 shape = SubResource("CapsuleShape2D_u3f3p")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=597067781]

@@ -12,6 +12,8 @@ size = Vector2(20, 32)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vg7sv"]
 size = Vector2(7, 20)
 
+[sub_resource type="LabelSettings" id="LabelSettings_ripxc"]
+
 [node name="Game" type="Node2D" unique_id=2145327435]
 
 [node name="Player" parent="." unique_id=1062904473 instance=ExtResource("1_t585p")]
@@ -35,14 +37,6 @@ next_level = "forest"
 position = Vector2(0, -6)
 shape = SubResource("RectangleShape2D_ripxc")
 
-[node name="TextEdit" type="TextEdit" parent="LevelEnd" unique_id=2020226315]
-offset_left = -468.0
-offset_top = -95.0
-offset_right = -230.0
-offset_bottom = -61.0
-scale = Vector2(0.37621775, 0.49136427)
-text = "You can Double Jump"
-
 [node name="squirmy wormy" parent="LevelEnd" unique_id=1539238855 instance=ExtResource("5_ripxc")]
 position = Vector2(54, -7)
 
@@ -53,6 +47,15 @@ next_level = "Game"
 [node name="CollisionShape2D" parent="LevelEnd2" index="0" unique_id=1518570852]
 position = Vector2(-3, 1)
 shape = SubResource("RectangleShape2D_vg7sv")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1263551572]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1098623764]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "You can Double Jump"
+label_settings = SubResource("LabelSettings_ripxc")
+paragraph_separator = "\\"
 
 [editable path="LevelEnd"]
 [editable path="LevelEnd2"]
