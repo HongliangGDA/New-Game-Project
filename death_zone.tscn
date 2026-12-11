@@ -3,14 +3,14 @@
 [ext_resource type="Script" uid="uid://dwkn8bptj0tcp" path="res://scripts/death_zone.gd" id="1_sdten"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rentr"]
-size = Vector2(2315.5, 12)
+size = Vector2(5120.5, 9)
 
 [node name="DeathZone" type="Area2D" unique_id=1353095382]
 collision_mask = 2
 script = ExtResource("1_sdten")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=209779251]
-position = Vector2(1162.25, 135)
+position = Vector2(2564.75, 144.5)
 shape = SubResource("RectangleShape2D_rentr")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
