@@ -146,13 +146,13 @@ position = Vector2(934, 193)
 position = Vector2(1667, 193)
 
 [node name="crocodile8" parent="." unique_id=942811630 instance=ExtResource("11_t8vtq")]
-position = Vector2(1505, 189)
+position = Vector2(1505, 194)
 
 [node name="crocodile9" parent="." unique_id=666124874 instance=ExtResource("11_t8vtq")]
-position = Vector2(1452, 188)
+position = Vector2(1452, 194)
 
 [node name="checkpoint" parent="." unique_id=417839963 instance=ExtResource("12_ei81g")]
-position = Vector2(136, 181)
+position = Vector2(136, 182)
 
 [node name="checkpoint2" parent="." unique_id=133264280 instance=ExtResource("12_ei81g")]
 position = Vector2(884, 182)
